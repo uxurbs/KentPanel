@@ -1,0 +1,13 @@
+{
+  "appId": "com.kentpanel.app",
+  "appName": "KentPanel",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#0284C7"
+    }
+  }
+}

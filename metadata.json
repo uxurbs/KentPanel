@@ -1,0 +1,10 @@
+{
+  "name": "Remix KentPanel — Hava, AQI ve Kesinti Takip",
+  "description": "Az yer kaplayan bölgesel hava durumu, hava kalitesi indeksi (AQI) ve elektrik, doğalgaz, su kesintisi takip paneli.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

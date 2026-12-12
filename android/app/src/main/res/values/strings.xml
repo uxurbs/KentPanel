@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KentPanel</string>
+    <string name="title_activity_main">KentPanel</string>
+    <string name="package_name">com.kentpanel.app</string>
+    <string name="custom_url_scheme">com.kentpanel.app</string>
+</resources>
